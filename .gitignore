@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Build & caches
+.next/
+.next-dev/
+.turbo/
+.expo/
+dist/
+build/
+out/
+coverage/
+*.tsbuildinfo
+
+# Secrets & DBs
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.sqlite
+*.sqlite3
+*.db
+*.pem
+*.key
+
+# OS
+.DS_Store
